@@ -1,0 +1,21 @@
+[project]
+name = "data-pipelines"
+version = "0.1.0"
+description = "데이터 도메인별 파이프라인 학습 및 개발"
+readme = "README.md"
+requires-python = ">=3.14"
+
+[dependency-groups]
+base = [
+    "pandas",
+    "numpy",
+    "pyarrow",
+]
+
+dev = [
+    { include-group = "base" },
+    "jupyterlab",
+    "ipykernel",
+    "matplotlib",
+    "pytest",
+]

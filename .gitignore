@@ -1,0 +1,40 @@
+# Python 가상환경과 캐시
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook 체크포인트
+.ipynb_checkpoints/
+
+# 테스트 및 린트 캐시
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+
+# 도메인별 원천 데이터 및 처리 결과
+/pipelines/**/data/
+
+# 환경변수 및 인증 정보
+.env
+.env.*
+*.env
+.envrc
+.aws/
+.secrets/
+credentials.json
+secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# 운영체제 생성 파일
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
